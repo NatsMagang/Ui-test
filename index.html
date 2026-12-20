@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#15162b">
+  <title>Vice City — Wellness Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sun-glow"></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">V</span><span>VICE<span class="brand-light">CITY</span></span></div>
+      <div class="top-actions">
+        <span class="live-pill"><i></i> SYSTEM ONLINE</span>
+        <button class="icon-btn" aria-label="Notifications" id="notifyBtn"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><b class="notification-dot"></b></button>
+        <button class="avatar" aria-label="Open profile">D</button>
+      </div>
+    </header>
+
+    <section class="welcome-row">
+      <div>
+        <p class="eyebrow">MONDAY, JUNE 16, 2026 <span class="eyebrow-line"></span> 28°C · MIAMI</p>
+        <h1>Welcome back, <span>Durjoy.</span></h1>
+        <p class="subheading">Your day, your pace. Here's the latest overview.</p>
+      </div>
+      <div class="weather-card"><span class="weather-icon">☀</span><div><strong>28°</strong><small>Sunny skies</small></div></div>
+    </section>
+
+    <section class="search-row">
+      <label class="search-box"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="searchInput" type="search" placeholder="Search your dashboard..."></label>
+      <button class="filter-btn" id="filterBtn"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg><span>Filters</span></button>
+    </section>
+
+    <section class="stats-grid" id="statsGrid">
+      <article class="stat-card nutrition searchable">
+        <div class="card-top"><span class="round-icon">✳</span><span class="card-label">NUTRITION</span><span class="trend">+12%</span></div>
+        <div class="stat-value">1,200 <small>kcal</small></div>
+        <p>Daily energy target</p>
+        <div class="progress"><span style="width:68%"></span></div>
+        <div class="progress-meta"><span>68% completed</span><span>1,760 goal</span></div>
+      </article>
+      <article class="stat-card workout searchable">
+        <div class="card-top"><span class="round-icon">↗</span><span class="card-label">ACTIVITY</span><span class="trend">+8%</span></div>
+        <div class="stat-value">7,000 <small>steps</small></div>
+        <p>Daily movement</p>
+        <div class="progress"><span style="width:70%"></span></div>
+        <div class="progress-meta"><span>70% completed</span><span>10k goal</span></div>
+      </article>
+      <article class="stat-card sleep searchable">
+        <div class="card-top"><span class="round-icon">☾</span><span class="card-label">SLEEP</span><span class="trend">+5%</span></div>
+        <div class="stat-value">7.8 <small>hours</small></div>
+        <p>Rest and recovery</p>
+        <div class="progress"><span style="width:82%"></span></div>
+        <div class="progress-meta"><span>Great consistency</span><span>8h goal</span></div>
+      </article>
+    </section>
+
+    <section class="appointment-panel searchable">
+      <div class="appointment-copy">
+        <p class="eyebrow">UP NEXT · YOUR SCHEDULE</p>
+        <h2>Make time<br>for <em>yourself.</em></h2>
+        <p class="appointment-date">02 February, 2027</p>
+        <p class="appointment-note">Routine wellness check · Oceanview Clinic</p>
+        <button class="glass-button" id="detailsBtn">View appointment <span>↗</span></button>
+      </div>
+      <div class="orbital-wrap" aria-label="Appointment at 7 PM">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="orbit-center"><strong>7:00</strong><span>PM</span><small>YOUR NEXT<br>CHECK-IN</small></div>
+        <span class="orbit-dot"></span>
+      </div>
+      <div class="panel-sun"></div>
+    </section>
+
+    <section class="section-heading"><div><p class="eyebrow">EXPLORE YOUR CITY</p><h3>Services <span>& support</span></h3></div><a href="#services">View all <span>↗</span></a></section>
+    <section class="services-grid" id="services">
+      <button class="service-card searchable" data-service="Home Healthcare"><span class="service-icon">✚</span><strong>Home Healthcare</strong><small>Care at your doorstep</small></button>
+      <button class="service-card searchable" data-service="Clinic / Hospital"><span class="service-icon">▥</span><strong>Clinic / Hospital</strong><small>Find nearby specialists</small></button>
+      <button class="service-card searchable" data-service="Dental Care"><span class="service-icon">◈</span><strong>Dental Care</strong><small>Keep your smile bright</small></button>
+      <button class="service-card searchable" data-service="Lab Tests"><span class="service-icon">⚗</span><strong>Lab Tests</strong><small>Book a health check</small></button>
+      <button class="service-card searchable" data-service="Wellness"><span class="service-icon">❀</span><strong>Wellness</strong><small>Mind and body</small></button>
+      <button class="service-card searchable" data-service="Pharmacy"><span class="service-icon">＋</span><strong>Pharmacy</strong><small>Everyday essentials</small></button>
+    </section>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-tab="Home"><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-tab="Schedule"><span>▦</span><small>Schedule</small></button>
+      <button class="nav-item" data-tab="Activity"><span>◉</span><small>Activity</small></button>
+      <button class="nav-item" data-tab="More"><span>⠿</span><small>More</small></button>
+    </nav>
+    <div class="toast" id="toast" role="status"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
